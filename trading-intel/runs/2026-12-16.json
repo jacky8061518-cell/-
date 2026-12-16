@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T02:29:58.411998+00:00",
+  "generated_at": "2026-12-16T17:26:54.423765+00:00",
   "watchlist": [
     {
       "ticker": "2330.TW",
@@ -7,13 +7,13 @@
       "entity_id": "TW:2330",
       "quality_alerts": [],
       "tradable": true,
-      "last_close": 1985.0,
-      "ewma_volatility": 0.44852133394176047,
+      "last_close": 2000.0,
+      "ewma_volatility": 0.4715362559183915,
       "stationarity_verdict": "INCONCLUSIVE",
-      "ou_half_life_days": 0.12282654427120772,
+      "ou_half_life_days": 0.10798787929483608,
       "trend": "TRENDING_DOWN",
       "volatility_state": "EXTREME",
-      "momentum_score": 0.10432569974554706
+      "momentum_score": 0.1657894736842105
     },
     {
       "ticker": "2454.TW",
@@ -21,13 +21,13 @@
       "entity_id": "TW:2454",
       "quality_alerts": [],
       "tradable": true,
-      "last_close": 3265.0,
-      "ewma_volatility": 0.7746701373331437,
+      "last_close": 3355.0,
+      "ewma_volatility": 0.8099555620280274,
       "stationarity_verdict": "STATIONARY",
-      "ou_half_life_days": 0.27174376062118893,
+      "ou_half_life_days": 0.2690923738700495,
       "trend": "TRENDING_DOWN",
       "volatility_state": "EXTREME",
-      "momentum_score": 1.1041095890410957
+      "momentum_score": 1.1142061281337048
     },
     {
       "ticker": "2317.TW",
@@ -35,13 +35,13 @@
       "entity_id": "TW:2317",
       "quality_alerts": [],
       "tradable": true,
-      "last_close": 204.5,
-      "ewma_volatility": 0.46827062102870454,
+      "last_close": 206.0,
+      "ewma_volatility": 0.49221522467865936,
       "stationarity_verdict": "STATIONARY",
       "ou_half_life_days": null,
       "trend": "TRENDING_DOWN",
       "volatility_state": "EXTREME",
-      "momentum_score": -0.05603448275862066
+      "momentum_score": -0.043763676148796504
     },
     {
       "ticker": "2308.TW",
@@ -49,13 +49,13 @@
       "entity_id": "TW:2308",
       "quality_alerts": [],
       "tradable": true,
-      "last_close": 897.0,
-      "ewma_volatility": 0.7945196120176261,
+      "last_close": 919.0,
+      "ewma_volatility": 0.834163301843241,
       "stationarity_verdict": "INCONCLUSIVE",
-      "ou_half_life_days": 0.241012694601618,
+      "ou_half_life_days": 0.23912789995648795,
       "trend": "TRENDING_DOWN",
       "volatility_state": "EXTREME",
-      "momentum_score": -0.2382671480144405
+      "momentum_score": -0.14176245210727967
     },
     {
       "ticker": "3008.TW",
@@ -63,13 +63,13 @@
       "entity_id": "TW:3008",
       "quality_alerts": [],
       "tradable": true,
-      "last_close": 3790.0,
-      "ewma_volatility": 0.8139591369752692,
+      "last_close": 3875.0,
+      "ewma_volatility": 0.8535171161652314,
       "stationarity_verdict": "STATIONARY",
-      "ou_half_life_days": 0.21789206790520455,
+      "ou_half_life_days": 0.21676186327055585,
       "trend": "TRENDING_DOWN",
       "volatility_state": "EXTREME",
-      "momentum_score": 0.8580246913580247
+      "momentum_score": 1.0168776371308015
     }
   ],
   "candidates": [
